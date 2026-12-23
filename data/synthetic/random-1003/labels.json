@@ -1,0 +1,718 @@
+{
+  "description": "Random mixture with 2 columns.",
+  "name": "random-1003",
+  "pages": [
+    {
+      "continues_from_previous": [],
+      "continues_on_next": [
+        {
+          "block": 13,
+          "inside_row": false,
+          "type": "table"
+        }
+      ],
+      "elements": [
+        {
+          "bbox": [
+            48.0,
+            48.0,
+            564.0,
+            73.4
+          ],
+          "block": 0,
+          "column": 1,
+          "columns_in_section": 1,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            48.0,
+            79.4,
+            564.0,
+            105.9
+          ],
+          "block": 1,
+          "column": 1,
+          "columns_in_section": 1,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            114.4,
+            297.0,
+            130.4
+          ],
+          "block": 2,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            48.0,
+            136.4,
+            297.0,
+            202.7
+          ],
+          "block": 3,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            208.6,
+            297.0,
+            274.9
+          ],
+          "block": 4,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            280.9,
+            297.0,
+            303.0
+          ],
+          "block": 5,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            312.3,
+            297.0,
+            328.3
+          ],
+          "block": 6,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            48.0,
+            334.3,
+            297.0,
+            356.4
+          ],
+          "block": 7,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            315.0,
+            114.4,
+            564.0,
+            147.5
+          ],
+          "block": 7,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            315.0,
+            153.5,
+            564.0,
+            219.8
+          ],
+          "block": 8,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            315.0,
+            225.7,
+            564.0,
+            247.8
+          ],
+          "block": 9,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            315.0,
+            257.2,
+            564.0,
+            273.2
+          ],
+          "block": 10,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            315.0,
+            279.2,
+            564.0,
+            323.4
+          ],
+          "block": 11,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            315.0,
+            329.3,
+            564.0,
+            366.7
+          ],
+          "block": 12,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "list"
+        },
+        {
+          "bbox": [
+            48.0,
+            375.2,
+            564.0,
+            731.1
+          ],
+          "block": 13,
+          "column": 1,
+          "columns_in_section": 1,
+          "header_on_page": true,
+          "rows": [
+            1,
+            20
+          ],
+          "total_rows": 36,
+          "type": "table"
+        }
+      ],
+      "has_raster_figure": false,
+      "has_table": true,
+      "has_vector_figure": false,
+      "is_scan": false,
+      "max_columns": 2,
+      "page": 1,
+      "text_not_in_markdown": [
+        "Informatieblad bodem",
+        "1"
+      ]
+    },
+    {
+      "continues_from_previous": [
+        {
+          "block": 13,
+          "inside_row": false,
+          "type": "table"
+        }
+      ],
+      "continues_on_next": [
+        {
+          "block": 19,
+          "inside_row": false,
+          "type": "table"
+        }
+      ],
+      "elements": [
+        {
+          "bbox": [
+            48.0,
+            48.0,
+            564.0,
+            309.3
+          ],
+          "block": 13,
+          "column": 1,
+          "columns_in_section": 1,
+          "header_on_page": false,
+          "rows": [
+            21,
+            36
+          ],
+          "total_rows": 36,
+          "type": "table"
+        },
+        {
+          "bbox": [
+            48.0,
+            317.8,
+            297.0,
+            333.9
+          ],
+          "block": 14,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            48.0,
+            339.8,
+            297.0,
+            417.2
+          ],
+          "block": 15,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            315.0,
+            317.8,
+            564.0,
+            333.9
+          ],
+          "block": 16,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            315.0,
+            339.8,
+            564.0,
+            384.0
+          ],
+          "block": 17,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            315.0,
+            390.0,
+            564.0,
+            440.5
+          ],
+          "block": 18,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "list"
+        },
+        {
+          "bbox": [
+            48.0,
+            449.0,
+            564.0,
+            735.0
+          ],
+          "block": 19,
+          "column": 1,
+          "columns_in_section": 1,
+          "header_on_page": true,
+          "rows": [
+            1,
+            10
+          ],
+          "total_rows": 14,
+          "type": "table"
+        }
+      ],
+      "has_raster_figure": false,
+      "has_table": true,
+      "has_vector_figure": false,
+      "is_scan": false,
+      "max_columns": 2,
+      "page": 2,
+      "text_not_in_markdown": [
+        "Informatieblad bodem",
+        "2"
+      ]
+    },
+    {
+      "continues_from_previous": [
+        {
+          "block": 19,
+          "inside_row": false,
+          "type": "table"
+        }
+      ],
+      "continues_on_next": [],
+      "elements": [
+        {
+          "bbox": [
+            48.0,
+            48.0,
+            564.0,
+            179.9
+          ],
+          "block": 19,
+          "column": 1,
+          "columns_in_section": 1,
+          "header_on_page": true,
+          "rows": [
+            11,
+            14
+          ],
+          "total_rows": 14,
+          "type": "table"
+        },
+        {
+          "bbox": [
+            48.0,
+            188.4,
+            297.0,
+            204.5
+          ],
+          "block": 20,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            48.0,
+            210.4,
+            297.0,
+            265.7
+          ],
+          "block": 21,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            271.6,
+            297.0,
+            348.5
+          ],
+          "block": 22,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "list"
+        },
+        {
+          "bbox": [
+            48.0,
+            357.9,
+            297.0,
+            373.9
+          ],
+          "block": 23,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            48.0,
+            379.9,
+            297.0,
+            446.2
+          ],
+          "block": 24,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            452.1,
+            297.0,
+            496.3
+          ],
+          "block": 25,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            502.3,
+            297.0,
+            524.4
+          ],
+          "block": 26,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            533.7,
+            297.0,
+            549.7
+          ],
+          "block": 27,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            48.0,
+            555.7,
+            297.0,
+            622.0
+          ],
+          "block": 28,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            627.9,
+            297.0,
+            694.2
+          ],
+          "block": 29,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            315.0,
+            188.4,
+            564.0,
+            315.7
+          ],
+          "block": 30,
+          "column": 2,
+          "columns_in_section": 2,
+          "header_on_page": true,
+          "rows": [
+            1,
+            6
+          ],
+          "total_rows": 6,
+          "type": "table"
+        },
+        {
+          "bbox": [
+            315.0,
+            325.1,
+            564.0,
+            341.1
+          ],
+          "block": 31,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            315.0,
+            347.0,
+            564.0,
+            402.3
+          ],
+          "block": 32,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            315.0,
+            410.8,
+            564.0,
+            570.7
+          ],
+          "block": 33,
+          "column": 2,
+          "columns_in_section": 2,
+          "header_on_page": true,
+          "rows": [
+            1,
+            8
+          ],
+          "total_rows": 8,
+          "type": "table"
+        },
+        {
+          "bbox": [
+            315.0,
+            580.1,
+            564.0,
+            596.1
+          ],
+          "block": 34,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            315.0,
+            602.1,
+            564.0,
+            668.4
+          ],
+          "block": 35,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        }
+      ],
+      "has_raster_figure": false,
+      "has_table": true,
+      "has_vector_figure": false,
+      "is_scan": false,
+      "max_columns": 2,
+      "page": 3,
+      "text_not_in_markdown": [
+        "Informatieblad bodem",
+        "3"
+      ]
+    },
+    {
+      "continues_from_previous": [],
+      "continues_on_next": [],
+      "elements": [
+        {
+          "bbox": [
+            48.0,
+            48.0,
+            297.0,
+            201.0
+          ],
+          "block": 36,
+          "column": 1,
+          "columns_in_section": 2,
+          "kind": "raster",
+          "picture_on_page": true,
+          "type": "figure"
+        },
+        {
+          "bbox": [
+            48.0,
+            209.5,
+            564.0,
+            679.8
+          ],
+          "block": 37,
+          "column": 1,
+          "columns_in_section": 1,
+          "header_on_page": true,
+          "rows": [
+            1,
+            27
+          ],
+          "total_rows": 27,
+          "type": "table"
+        },
+        {
+          "bbox": [
+            48.0,
+            688.3,
+            297.0,
+            704.3
+          ],
+          "block": 38,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            48.0,
+            710.2,
+            297.0,
+            743.4
+          ],
+          "block": 39,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            315.0,
+            688.3,
+            564.0,
+            732.5
+          ],
+          "block": 39,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        }
+      ],
+      "has_raster_figure": true,
+      "has_table": true,
+      "has_vector_figure": false,
+      "is_scan": false,
+      "max_columns": 2,
+      "page": 4,
+      "text_not_in_markdown": [
+        "Informatieblad bodem",
+        "4"
+      ]
+    },
+    {
+      "continues_from_previous": [],
+      "continues_on_next": [],
+      "elements": [
+        {
+          "bbox": [
+            48.0,
+            48.0,
+            297.0,
+            64.0
+          ],
+          "block": 40,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            48.0,
+            70.0,
+            297.0,
+            136.3
+          ],
+          "block": 41,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            315.0,
+            48.0,
+            564.0,
+            125.3
+          ],
+          "block": 42,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        }
+      ],
+      "has_raster_figure": false,
+      "has_table": false,
+      "has_vector_figure": false,
+      "is_scan": false,
+      "max_columns": 2,
+      "page": 5,
+      "text_not_in_markdown": [
+        "Informatieblad bodem",
+        "5"
+      ]
+    }
+  ]
+}

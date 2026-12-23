@@ -1,0 +1,480 @@
+[
+  {
+    "description": "Easy control: one column of digital text, no tables or figures.",
+    "max_columns": 1,
+    "name": "01-controle-een-kolom",
+    "pages": 2,
+    "pages_with_figure": [],
+    "pages_with_table": [],
+    "scanned_pages": [],
+    "types_crossing_pages": [
+      "paragraph"
+    ]
+  },
+  {
+    "description": "Control: two columns of digital text only. Paragraphs still run over columns and the page.",
+    "max_columns": 2,
+    "name": "02-controle-twee-kolommen",
+    "pages": 2,
+    "pages_with_figure": [],
+    "pages_with_table": [],
+    "scanned_pages": [],
+    "types_crossing_pages": [
+      "paragraph"
+    ]
+  },
+  {
+    "description": "Two columns with small tables, a vector chart, a photo, a list and a callout between the text.",
+    "max_columns": 2,
+    "name": "03-twee-kolommen-gemengd",
+    "pages": 2,
+    "pages_with_figure": [
+      1
+    ],
+    "pages_with_table": [
+      1,
+      2
+    ],
+    "scanned_pages": [],
+    "types_crossing_pages": []
+  },
+  {
+    "description": "Three narrow justified columns with hyphenation, tables and figures.",
+    "max_columns": 3,
+    "name": "04-drie-kolommen-nieuwsbrief",
+    "pages": 2,
+    "pages_with_figure": [
+      1,
+      2
+    ],
+    "pages_with_table": [
+      1
+    ],
+    "scanned_pages": [],
+    "types_crossing_pages": []
+  },
+  {
+    "description": "A full-width table runs on to the next page. The header is printed again.",
+    "max_columns": 2,
+    "name": "05-tabel-over-pagina-met-kop",
+    "pages": 2,
+    "pages_with_figure": [
+      1
+    ],
+    "pages_with_table": [
+      1,
+      2
+    ],
+    "scanned_pages": [],
+    "types_crossing_pages": [
+      "table"
+    ]
+  },
+  {
+    "description": "A full-width table runs on to the next page without a header there.",
+    "max_columns": 2,
+    "name": "06-tabel-over-pagina-zonder-kop",
+    "pages": 2,
+    "pages_with_figure": [
+      1
+    ],
+    "pages_with_table": [
+      1,
+      2
+    ],
+    "scanned_pages": [],
+    "types_crossing_pages": [
+      "table"
+    ]
+  },
+  {
+    "description": "A table inside a text column runs on into the next column and then on to the next page, without a header.",
+    "max_columns": 2,
+    "name": "07-tabel-over-kolom-en-pagina",
+    "pages": 2,
+    "pages_with_figure": [
+      2
+    ],
+    "pages_with_table": [
+      1,
+      2
+    ],
+    "scanned_pages": [],
+    "types_crossing_pages": [
+      "table"
+    ]
+  },
+  {
+    "description": "A page break falls inside a table row, so one cell is spread over two pages. No repeated header.",
+    "max_columns": 2,
+    "name": "08-tabel-breekt-in-rij",
+    "pages": 2,
+    "pages_with_figure": [
+      2
+    ],
+    "pages_with_table": [
+      1,
+      2
+    ],
+    "scanned_pages": [],
+    "types_crossing_pages": [
+      "table"
+    ]
+  },
+  {
+    "description": "A table without rules covers three pages or more, with a '(vervolg)' label and a repeated header.",
+    "max_columns": 2,
+    "name": "09-tabel-drie-paginas-vervolg",
+    "pages": 4,
+    "pages_with_figure": [
+      1
+    ],
+    "pages_with_table": [
+      1,
+      2,
+      3
+    ],
+    "scanned_pages": [],
+    "types_crossing_pages": [
+      "paragraph",
+      "table"
+    ]
+  },
+  {
+    "description": "Trap: one table ends at the bottom of a page and a different table with the same columns starts the next. They must stay apart.",
+    "max_columns": 2,
+    "name": "10-twee-tabellen-niet-samenvoegen",
+    "pages": 2,
+    "pages_with_figure": [
+      1
+    ],
+    "pages_with_table": [
+      1,
+      2
+    ],
+    "scanned_pages": [],
+    "types_crossing_pages": []
+  },
+  {
+    "description": "A paragraph runs on to the next page, but a full-width table is printed at the top of that page in between.",
+    "max_columns": 2,
+    "name": "11-tabel-onderbreekt-alinea",
+    "pages": 2,
+    "pages_with_figure": [
+      1
+    ],
+    "pages_with_table": [
+      2
+    ],
+    "scanned_pages": [],
+    "types_crossing_pages": [
+      "paragraph"
+    ]
+  },
+  {
+    "description": "A tall picture is cut by the page break: its top is on one page, its bottom and caption on the next.",
+    "max_columns": 2,
+    "name": "12-figuur-over-pagina",
+    "pages": 2,
+    "pages_with_figure": [
+      1,
+      2
+    ],
+    "pages_with_table": [
+      2
+    ],
+    "scanned_pages": [],
+    "types_crossing_pages": [
+      "figure"
+    ]
+  },
+  {
+    "description": "A figure closes a page and its caption is on the next one.",
+    "max_columns": 2,
+    "name": "13-bijschrift-op-volgende-pagina",
+    "pages": 2,
+    "pages_with_figure": [
+      1,
+      2
+    ],
+    "pages_with_table": [
+      1
+    ],
+    "scanned_pages": [],
+    "types_crossing_pages": [
+      "figure"
+    ]
+  },
+  {
+    "description": "Tables with a link in every row, empty cells and literal pipe characters; one crosses the page.",
+    "max_columns": 2,
+    "name": "14-tabel-met-links",
+    "pages": 2,
+    "pages_with_figure": [],
+    "pages_with_table": [
+      1,
+      2
+    ],
+    "scanned_pages": [],
+    "types_crossing_pages": [
+      "table"
+    ]
+  },
+  {
+    "description": "The number of columns changes from one to three to two on the same page, which tests reading order.",
+    "max_columns": 3,
+    "name": "15-wisselende-kolommen",
+    "pages": 2,
+    "pages_with_figure": [
+      1
+    ],
+    "pages_with_table": [
+      1
+    ],
+    "scanned_pages": [],
+    "types_crossing_pages": []
+  },
+  {
+    "description": "A long two-column report that combines every kind of page crossing.",
+    "max_columns": 2,
+    "name": "16-lang-rapport-alles-samen",
+    "pages": 7,
+    "pages_with_figure": [
+      1,
+      4,
+      5,
+      6,
+      7
+    ],
+    "pages_with_table": [
+      2,
+      3,
+      4,
+      5
+    ],
+    "scanned_pages": [],
+    "types_crossing_pages": [
+      "figure",
+      "paragraph",
+      "table"
+    ]
+  },
+  {
+    "description": "Needs OCR: the same document as tabel-over-pagina-zonder-kop, as a scan without a text layer.",
+    "max_columns": 2,
+    "name": "17-scan-tabel-zonder-kop",
+    "pages": 2,
+    "pages_with_figure": [
+      1
+    ],
+    "pages_with_table": [
+      1,
+      2
+    ],
+    "scanned_pages": [
+      1,
+      2
+    ],
+    "types_crossing_pages": [
+      "table"
+    ]
+  },
+  {
+    "description": "Needs OCR: the same document as drie-kolommen-nieuwsbrief, as a more skewed scan.",
+    "max_columns": 3,
+    "name": "18-scan-drie-kolommen",
+    "pages": 2,
+    "pages_with_figure": [
+      1,
+      2
+    ],
+    "pages_with_table": [
+      1
+    ],
+    "scanned_pages": [
+      1,
+      2
+    ],
+    "types_crossing_pages": []
+  },
+  {
+    "description": "Needs OCR on page 2 only: the same document as tabel-breekt-in-rij with one scanned page, so a row runs from a digital on to a scanned page.",
+    "max_columns": 2,
+    "name": "19-deels-gescand",
+    "pages": 2,
+    "pages_with_figure": [
+      2
+    ],
+    "pages_with_table": [
+      1,
+      2
+    ],
+    "scanned_pages": [
+      2
+    ],
+    "types_crossing_pages": [
+      "table"
+    ]
+  },
+  {
+    "description": "Random mixture with 2 columns.",
+    "max_columns": 2,
+    "name": "random-1000",
+    "pages": 5,
+    "pages_with_figure": [
+      1,
+      2,
+      3
+    ],
+    "pages_with_table": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "scanned_pages": [],
+    "types_crossing_pages": [
+      "paragraph",
+      "table"
+    ]
+  },
+  {
+    "description": "Random mixture with 2 columns (needs OCR).",
+    "max_columns": 2,
+    "name": "random-1001",
+    "pages": 2,
+    "pages_with_figure": [
+      1
+    ],
+    "pages_with_table": [
+      1,
+      2
+    ],
+    "scanned_pages": [
+      1,
+      2
+    ],
+    "types_crossing_pages": [
+      "paragraph"
+    ]
+  },
+  {
+    "description": "Random mixture with 3 columns.",
+    "max_columns": 3,
+    "name": "random-1002",
+    "pages": 4,
+    "pages_with_figure": [
+      2,
+      3,
+      4
+    ],
+    "pages_with_table": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "scanned_pages": [],
+    "types_crossing_pages": [
+      "table"
+    ]
+  },
+  {
+    "description": "Random mixture with 2 columns.",
+    "max_columns": 2,
+    "name": "random-1003",
+    "pages": 5,
+    "pages_with_figure": [
+      4
+    ],
+    "pages_with_table": [
+      1,
+      2,
+      3,
+      4
+    ],
+    "scanned_pages": [],
+    "types_crossing_pages": [
+      "table"
+    ]
+  },
+  {
+    "description": "Random mixture with 2 columns (needs OCR).",
+    "max_columns": 2,
+    "name": "random-1004",
+    "pages": 3,
+    "pages_with_figure": [
+      1,
+      2,
+      3
+    ],
+    "pages_with_table": [],
+    "scanned_pages": [
+      1,
+      2,
+      3
+    ],
+    "types_crossing_pages": []
+  },
+  {
+    "description": "Random mixture with 2 columns.",
+    "max_columns": 2,
+    "name": "random-1005",
+    "pages": 5,
+    "pages_with_figure": [
+      2,
+      4,
+      5
+    ],
+    "pages_with_table": [
+      3,
+      4,
+      5
+    ],
+    "scanned_pages": [],
+    "types_crossing_pages": [
+      "paragraph",
+      "table"
+    ]
+  },
+  {
+    "description": "Random mixture with 2 columns (needs OCR).",
+    "max_columns": 2,
+    "name": "random-1006",
+    "pages": 3,
+    "pages_with_figure": [
+      1,
+      2
+    ],
+    "pages_with_table": [
+      1,
+      2,
+      3
+    ],
+    "scanned_pages": [
+      1,
+      2,
+      3
+    ],
+    "types_crossing_pages": [
+      "table"
+    ]
+  },
+  {
+    "description": "Random mixture with 2 columns.",
+    "max_columns": 2,
+    "name": "random-1007",
+    "pages": 3,
+    "pages_with_figure": [
+      1,
+      2,
+      3
+    ],
+    "pages_with_table": [
+      1
+    ],
+    "scanned_pages": [],
+    "types_crossing_pages": []
+  }
+]

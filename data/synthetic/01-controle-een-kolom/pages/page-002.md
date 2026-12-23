@@ -1,0 +1,1 @@
+verliest volgens de berekening ongeveer 18 % van de werkzame stikstof. Door de lage temperaturen kwam de mineralisatie in maart pas laat op gang. Het organischekoolstofgehalte in de bouwvoor lag in Molenrode tussen 1,0 % en 3,5 %.

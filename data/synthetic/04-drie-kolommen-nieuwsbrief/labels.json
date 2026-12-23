@@ -1,0 +1,477 @@
+{
+  "description": "Three narrow justified columns with hyphenation, tables and figures.",
+  "name": "04-drie-kolommen-nieuwsbrief",
+  "pages": [
+    {
+      "continues_from_previous": [],
+      "continues_on_next": [],
+      "elements": [
+        {
+          "bbox": [
+            40.0,
+            40.0,
+            555.3,
+            66.9
+          ],
+          "block": 0,
+          "column": 1,
+          "columns_in_section": 1,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            40.0,
+            73.2,
+            555.3,
+            101.3
+          ],
+          "block": 1,
+          "column": 1,
+          "columns_in_section": 1,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            40.0,
+            110.3,
+            201.1,
+            127.3
+          ],
+          "block": 2,
+          "column": 1,
+          "columns_in_section": 3,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            40.0,
+            133.6,
+            201.1,
+            262.3
+          ],
+          "block": 3,
+          "column": 1,
+          "columns_in_section": 3,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            40.0,
+            268.6,
+            201.1,
+            397.3
+          ],
+          "block": 4,
+          "column": 1,
+          "columns_in_section": 3,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            40.0,
+            406.3,
+            201.1,
+            551.7
+          ],
+          "block": 5,
+          "column": 1,
+          "columns_in_section": 3,
+          "kind": "raster",
+          "picture_on_page": true,
+          "type": "figure"
+        },
+        {
+          "bbox": [
+            40.0,
+            561.6,
+            201.1,
+            578.6
+          ],
+          "block": 6,
+          "column": 1,
+          "columns_in_section": 3,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            40.0,
+            584.9,
+            201.1,
+            666.8
+          ],
+          "block": 7,
+          "column": 1,
+          "columns_in_section": 3,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            40.0,
+            673.1,
+            201.1,
+            801.8
+          ],
+          "block": 8,
+          "column": 1,
+          "columns_in_section": 3,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            217.1,
+            110.3,
+            378.2,
+            301.3
+          ],
+          "block": 9,
+          "column": 2,
+          "columns_in_section": 3,
+          "header_on_page": true,
+          "rows": [
+            1,
+            6
+          ],
+          "total_rows": 6,
+          "type": "table"
+        },
+        {
+          "bbox": [
+            217.1,
+            311.2,
+            378.2,
+            328.2
+          ],
+          "block": 10,
+          "column": 2,
+          "columns_in_section": 3,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            217.1,
+            334.5,
+            378.2,
+            404.7
+          ],
+          "block": 11,
+          "column": 2,
+          "columns_in_section": 3,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            217.1,
+            411.0,
+            378.2,
+            492.9
+          ],
+          "block": 12,
+          "column": 2,
+          "columns_in_section": 3,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            217.1,
+            501.9,
+            378.2,
+            655.4
+          ],
+          "block": 13,
+          "column": 2,
+          "columns_in_section": 3,
+          "kind": "raster",
+          "picture_on_page": true,
+          "type": "figure"
+        },
+        {
+          "bbox": [
+            217.1,
+            665.3,
+            378.2,
+            682.3
+          ],
+          "block": 14,
+          "column": 2,
+          "columns_in_section": 3,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            217.1,
+            688.6,
+            378.2,
+            793.9
+          ],
+          "block": 15,
+          "column": 2,
+          "columns_in_section": 3,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            394.2,
+            110.3,
+            555.3,
+            180.5
+          ],
+          "block": 16,
+          "column": 3,
+          "columns_in_section": 3,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            394.2,
+            190.4,
+            555.3,
+            207.4
+          ],
+          "block": 17,
+          "column": 3,
+          "columns_in_section": 3,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            394.2,
+            213.7,
+            555.3,
+            307.3
+          ],
+          "block": 18,
+          "column": 3,
+          "columns_in_section": 3,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            394.2,
+            313.6,
+            555.3,
+            418.9
+          ],
+          "block": 19,
+          "column": 3,
+          "columns_in_section": 3,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            394.2,
+            425.2,
+            555.3,
+            460.3
+          ],
+          "block": 20,
+          "column": 3,
+          "columns_in_section": 3,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            394.2,
+            470.2,
+            555.3,
+            487.1
+          ],
+          "block": 21,
+          "column": 3,
+          "columns_in_section": 3,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            394.2,
+            493.4,
+            555.3,
+            633.8
+          ],
+          "block": 22,
+          "column": 3,
+          "columns_in_section": 3,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            394.2,
+            640.1,
+            555.3,
+            710.3
+          ],
+          "block": 23,
+          "column": 3,
+          "columns_in_section": 3,
+          "type": "paragraph"
+        }
+      ],
+      "has_raster_figure": true,
+      "has_table": true,
+      "has_vector_figure": false,
+      "is_scan": false,
+      "max_columns": 3,
+      "page": 1,
+      "text_not_in_markdown": [
+        "Nieuwsbrief proefveld",
+        "Jaargang 12 | 1"
+      ]
+    },
+    {
+      "continues_from_previous": [],
+      "continues_on_next": [],
+      "elements": [
+        {
+          "bbox": [
+            40.0,
+            40.0,
+            201.1,
+            193.5
+          ],
+          "block": 24,
+          "chart_data": [
+            [
+              "mrt",
+              50.0
+            ],
+            [
+              "apr",
+              27.0
+            ],
+            [
+              "mei",
+              27.0
+            ],
+            [
+              "jun",
+              30.0
+            ],
+            [
+              "jul",
+              62.0
+            ],
+            [
+              "aug",
+              78.0
+            ],
+            [
+              "sep",
+              38.0
+            ]
+          ],
+          "column": 1,
+          "columns_in_section": 3,
+          "kind": "vector",
+          "picture_on_page": true,
+          "type": "figure"
+        },
+        {
+          "bbox": [
+            40.0,
+            199.8,
+            201.1,
+            276.8
+          ],
+          "block": 25,
+          "column": 1,
+          "columns_in_section": 3,
+          "type": "list"
+        },
+        {
+          "bbox": [
+            217.1,
+            40.0,
+            378.2,
+            73.9
+          ],
+          "block": 26,
+          "column": 2,
+          "columns_in_section": 3,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            217.1,
+            80.2,
+            378.2,
+            185.5
+          ],
+          "block": 27,
+          "column": 2,
+          "columns_in_section": 3,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            217.1,
+            191.8,
+            378.2,
+            297.1
+          ],
+          "block": 28,
+          "column": 2,
+          "columns_in_section": 3,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            394.2,
+            40.0,
+            555.3,
+            73.9
+          ],
+          "block": 29,
+          "column": 3,
+          "columns_in_section": 3,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            394.2,
+            80.2,
+            555.3,
+            173.8
+          ],
+          "block": 30,
+          "column": 3,
+          "columns_in_section": 3,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            394.2,
+            180.1,
+            555.3,
+            297.1
+          ],
+          "block": 31,
+          "column": 3,
+          "columns_in_section": 3,
+          "type": "paragraph"
+        }
+      ],
+      "has_raster_figure": false,
+      "has_table": false,
+      "has_vector_figure": true,
+      "is_scan": false,
+      "max_columns": 3,
+      "page": 2,
+      "text_not_in_markdown": [
+        "Nieuwsbrief proefveld",
+        "Jaargang 12 | 2",
+        "0",
+        "20",
+        "40",
+        "60",
+        "80",
+        "mm",
+        "mrt",
+        "apr",
+        "mei",
+        "jun",
+        "jul",
+        "aug",
+        "sep"
+      ]
+    }
+  ]
+}

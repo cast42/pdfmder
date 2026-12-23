@@ -1,0 +1,411 @@
+{
+  "description": "A table without rules covers three pages or more, with a '(vervolg)' label and a repeated header.",
+  "name": "09-tabel-drie-paginas-vervolg",
+  "pages": [
+    {
+      "continues_from_previous": [],
+      "continues_on_next": [
+        {
+          "block": 9,
+          "inside_row": false,
+          "type": "table"
+        }
+      ],
+      "elements": [
+        {
+          "bbox": [
+            48.0,
+            48.0,
+            547.3,
+            71.9
+          ],
+          "block": 0,
+          "column": 1,
+          "columns_in_section": 1,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            48.0,
+            77.5,
+            547.3,
+            102.5
+          ],
+          "block": 1,
+          "column": 1,
+          "columns_in_section": 1,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            110.5,
+            288.6,
+            125.6
+          ],
+          "block": 2,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            48.0,
+            131.2,
+            288.6,
+            224.8
+          ],
+          "block": 3,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            230.4,
+            288.6,
+            313.6
+          ],
+          "block": 4,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            306.6,
+            110.5,
+            547.3,
+            243.4
+          ],
+          "block": 5,
+          "chart_data": [
+            [
+              "Zand",
+              51.0
+            ],
+            [
+              "Leem",
+              16.0
+            ],
+            [
+              "Klei",
+              56.0
+            ],
+            [
+              "Veen",
+              62.0
+            ],
+            [
+              "Polder",
+              16.0
+            ]
+          ],
+          "column": 2,
+          "columns_in_section": 2,
+          "kind": "vector",
+          "picture_on_page": true,
+          "type": "figure"
+        },
+        {
+          "bbox": [
+            306.6,
+            252.2,
+            547.3,
+            267.2
+          ],
+          "block": 6,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            306.6,
+            272.8,
+            547.3,
+            356.0
+          ],
+          "block": 7,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            306.6,
+            361.6,
+            547.3,
+            444.8
+          ],
+          "block": 8,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            452.8,
+            547.3,
+            780.9
+          ],
+          "block": 9,
+          "column": 1,
+          "columns_in_section": 1,
+          "header_on_page": true,
+          "rows": [
+            1,
+            19
+          ],
+          "total_rows": 105,
+          "type": "table"
+        }
+      ],
+      "has_raster_figure": false,
+      "has_table": true,
+      "has_vector_figure": true,
+      "is_scan": false,
+      "max_columns": 2,
+      "page": 1,
+      "text_not_in_markdown": [
+        "Bijlage bij het jaarverslag",
+        "1",
+        "0",
+        "20",
+        "40",
+        "60",
+        "80",
+        "ton/ha",
+        "Zand",
+        "Leem",
+        "Klei",
+        "Veen",
+        "Polder"
+      ]
+    },
+    {
+      "continues_from_previous": [
+        {
+          "block": 9,
+          "inside_row": false,
+          "type": "table"
+        }
+      ],
+      "continues_on_next": [
+        {
+          "block": 9,
+          "inside_row": false,
+          "type": "table"
+        }
+      ],
+      "elements": [
+        {
+          "bbox": [
+            48.0,
+            48.0,
+            547.3,
+            786.4
+          ],
+          "block": 9,
+          "column": 1,
+          "columns_in_section": 1,
+          "header_on_page": true,
+          "rows": [
+            20,
+            64
+          ],
+          "total_rows": 105,
+          "type": "table"
+        }
+      ],
+      "has_raster_figure": false,
+      "has_table": true,
+      "has_vector_figure": false,
+      "is_scan": false,
+      "max_columns": 1,
+      "page": 2,
+      "text_not_in_markdown": [
+        "Bijlage bij het jaarverslag",
+        "2"
+      ]
+    },
+    {
+      "continues_from_previous": [
+        {
+          "block": 9,
+          "inside_row": false,
+          "type": "table"
+        }
+      ],
+      "continues_on_next": [
+        {
+          "block": 12,
+          "inside_row": false,
+          "type": "paragraph"
+        }
+      ],
+      "elements": [
+        {
+          "bbox": [
+            48.0,
+            48.0,
+            547.3,
+            723.3
+          ],
+          "block": 9,
+          "column": 1,
+          "columns_in_section": 1,
+          "header_on_page": true,
+          "rows": [
+            65,
+            105
+          ],
+          "total_rows": 105,
+          "type": "table"
+        },
+        {
+          "bbox": [
+            48.0,
+            731.3,
+            288.6,
+            746.4
+          ],
+          "block": 10,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            48.0,
+            752.0,
+            288.6,
+            793.6
+          ],
+          "block": 11,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            306.6,
+            731.3,
+            547.3,
+            772.9
+          ],
+          "block": 11,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            306.6,
+            778.5,
+            547.3,
+            788.9
+          ],
+          "block": 12,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        }
+      ],
+      "has_raster_figure": false,
+      "has_table": true,
+      "has_vector_figure": false,
+      "is_scan": false,
+      "max_columns": 2,
+      "page": 3,
+      "text_not_in_markdown": [
+        "Bijlage bij het jaarverslag",
+        "3"
+      ]
+    },
+    {
+      "continues_from_previous": [
+        {
+          "block": 12,
+          "inside_row": false,
+          "type": "paragraph"
+        }
+      ],
+      "continues_on_next": [],
+      "elements": [
+        {
+          "bbox": [
+            48.0,
+            48.0,
+            288.6,
+            89.6
+          ],
+          "block": 12,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            98.4,
+            288.6,
+            113.5
+          ],
+          "block": 13,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            48.0,
+            119.1,
+            288.6,
+            171.1
+          ],
+          "block": 14,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            306.6,
+            48.0,
+            547.3,
+            68.8
+          ],
+          "block": 14,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            306.6,
+            74.4,
+            547.3,
+            178.4
+          ],
+          "block": 15,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        }
+      ],
+      "has_raster_figure": false,
+      "has_table": false,
+      "has_vector_figure": false,
+      "is_scan": false,
+      "max_columns": 2,
+      "page": 4,
+      "text_not_in_markdown": [
+        "Bijlage bij het jaarverslag",
+        "4"
+      ]
+    }
+  ]
+}
