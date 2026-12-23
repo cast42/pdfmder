@@ -1,0 +1,508 @@
+{
+  "description": "A paragraph runs on to the next page, but a full-width table is printed at the top of that page in between.",
+  "name": "11-tabel-onderbreekt-alinea",
+  "pages": [
+    {
+      "continues_from_previous": [],
+      "continues_on_next": [
+        {
+          "block": 17,
+          "inside_row": false,
+          "type": "paragraph"
+        }
+      ],
+      "elements": [
+        {
+          "bbox": [
+            48.0,
+            48.0,
+            547.3,
+            79.4
+          ],
+          "block": 0,
+          "column": 1,
+          "columns_in_section": 1,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            48.0,
+            86.7,
+            547.3,
+            119.5
+          ],
+          "block": 1,
+          "column": 1,
+          "columns_in_section": 1,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            130.0,
+            288.6,
+            149.8
+          ],
+          "block": 2,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            48.0,
+            157.1,
+            288.6,
+            239.0
+          ],
+          "block": 3,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            246.4,
+            288.6,
+            328.3
+          ],
+          "block": 4,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            339.8,
+            288.6,
+            359.6
+          ],
+          "block": 5,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            48.0,
+            367.0,
+            288.6,
+            503.5
+          ],
+          "block": 6,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            510.8,
+            288.6,
+            592.7
+          ],
+          "block": 7,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            604.3,
+            288.6,
+            624.1
+          ],
+          "block": 8,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            48.0,
+            631.4,
+            288.6,
+            754.3
+          ],
+          "block": 9,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            761.6,
+            288.6,
+            788.9
+          ],
+          "block": 10,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            306.6,
+            130.0,
+            547.3,
+            198.3
+          ],
+          "block": 10,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            306.6,
+            209.8,
+            547.3,
+            229.6
+          ],
+          "block": 11,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            306.6,
+            236.9,
+            547.3,
+            305.2
+          ],
+          "block": 12,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            306.6,
+            312.5,
+            547.3,
+            421.7
+          ],
+          "block": 13,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            306.6,
+            432.2,
+            547.3,
+            593.1
+          ],
+          "block": 14,
+          "chart_data": [
+            [
+              "mrt",
+              12.0
+            ],
+            [
+              "apr",
+              68.0
+            ],
+            [
+              "mei",
+              55.0
+            ],
+            [
+              "jun",
+              66.0
+            ],
+            [
+              "jul",
+              88.0
+            ],
+            [
+              "aug",
+              39.0
+            ],
+            [
+              "sep",
+              90.0
+            ]
+          ],
+          "column": 2,
+          "columns_in_section": 2,
+          "kind": "vector",
+          "picture_on_page": true,
+          "type": "figure"
+        },
+        {
+          "bbox": [
+            306.6,
+            604.7,
+            547.3,
+            624.5
+          ],
+          "block": 15,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            306.6,
+            631.8,
+            547.3,
+            754.7
+          ],
+          "block": 16,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            306.6,
+            762.0,
+            547.3,
+            789.3
+          ],
+          "block": 17,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        }
+      ],
+      "has_raster_figure": false,
+      "has_table": false,
+      "has_vector_figure": true,
+      "is_scan": false,
+      "max_columns": 2,
+      "page": 1,
+      "text_not_in_markdown": [
+        "1",
+        "0",
+        "20",
+        "40",
+        "60",
+        "80",
+        "100",
+        "mm",
+        "mrt",
+        "apr",
+        "mei",
+        "jun",
+        "jul",
+        "aug",
+        "sep"
+      ]
+    },
+    {
+      "continues_from_previous": [
+        {
+          "block": 17,
+          "inside_row": false,
+          "type": "paragraph"
+        }
+      ],
+      "continues_on_next": [],
+      "elements": [
+        {
+          "bbox": [
+            48.0,
+            48.0,
+            547.3,
+            248.6
+          ],
+          "block": 30,
+          "column": 1,
+          "columns_in_section": 1,
+          "header_on_page": true,
+          "rows": [
+            1,
+            9
+          ],
+          "total_rows": 9,
+          "type": "table"
+        },
+        {
+          "bbox": [
+            48.0,
+            264.3,
+            288.6,
+            318.9
+          ],
+          "block": 17,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            330.5,
+            288.6,
+            350.3
+          ],
+          "block": 18,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            48.0,
+            357.6,
+            288.6,
+            439.5
+          ],
+          "block": 19,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            446.9,
+            288.6,
+            569.7
+          ],
+          "block": 20,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            581.3,
+            288.6,
+            601.1
+          ],
+          "block": 21,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            48.0,
+            608.4,
+            288.6,
+            744.9
+          ],
+          "block": 22,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            48.0,
+            752.3,
+            288.6,
+            793.2
+          ],
+          "block": 23,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            306.6,
+            264.3,
+            547.3,
+            305.3
+          ],
+          "block": 23,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            306.6,
+            316.8,
+            547.3,
+            336.6
+          ],
+          "block": 24,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            306.6,
+            344.0,
+            547.3,
+            412.2
+          ],
+          "block": 25,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            306.6,
+            419.6,
+            547.3,
+            515.1
+          ],
+          "block": 26,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            306.6,
+            526.7,
+            547.3,
+            546.5
+          ],
+          "block": 27,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "bbox": [
+            306.6,
+            553.8,
+            547.3,
+            676.7
+          ],
+          "block": 28,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "bbox": [
+            306.6,
+            684.0,
+            547.3,
+            793.2
+          ],
+          "block": 29,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        }
+      ],
+      "has_raster_figure": false,
+      "has_table": true,
+      "has_vector_figure": false,
+      "is_scan": false,
+      "max_columns": 2,
+      "page": 2,
+      "text_not_in_markdown": [
+        "2"
+      ]
+    }
+  ]
+}

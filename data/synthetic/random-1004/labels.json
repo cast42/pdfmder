@@ -1,0 +1,367 @@
+{
+  "description": "Random mixture with 2 columns (needs OCR).",
+  "name": "random-1004",
+  "pages": [
+    {
+      "continues_from_previous": [],
+      "continues_on_next": [],
+      "elements": [
+        {
+          "block": 0,
+          "column": 1,
+          "columns_in_section": 1,
+          "type": "heading"
+        },
+        {
+          "block": 1,
+          "column": 1,
+          "columns_in_section": 1,
+          "type": "paragraph"
+        },
+        {
+          "block": 2,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "block": 3,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "block": 4,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "list"
+        },
+        {
+          "block": 5,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "block": 6,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "block": 7,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "block": 8,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "block": 8,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "block": 9,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "block": 10,
+          "column": 2,
+          "columns_in_section": 2,
+          "kind": "raster",
+          "picture_on_page": true,
+          "type": "figure"
+        },
+        {
+          "block": 11,
+          "chart_data": [
+            [
+              "Zand",
+              76.0
+            ],
+            [
+              "Leem",
+              69.0
+            ],
+            [
+              "Klei",
+              37.0
+            ],
+            [
+              "Veen",
+              62.0
+            ],
+            [
+              "Polder",
+              13.0
+            ]
+          ],
+          "column": 1,
+          "columns_in_section": 1,
+          "kind": "vector",
+          "picture_on_page": true,
+          "type": "figure"
+        },
+        {
+          "block": 12,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "block": 13,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "block": 13,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        }
+      ],
+      "has_raster_figure": true,
+      "has_table": false,
+      "has_vector_figure": true,
+      "is_scan": true,
+      "max_columns": 2,
+      "page": 1,
+      "text_not_in_markdown": [
+        "1",
+        "0",
+        "20",
+        "40",
+        "60",
+        "80",
+        "ton/ha",
+        "Zand",
+        "Leem",
+        "Klei",
+        "Veen",
+        "Polder"
+      ]
+    },
+    {
+      "continues_from_previous": [],
+      "continues_on_next": [],
+      "elements": [
+        {
+          "block": 14,
+          "column": 1,
+          "columns_in_section": 2,
+          "kind": "raster",
+          "picture_on_page": true,
+          "type": "figure"
+        },
+        {
+          "block": 15,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "block": 16,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "block": 17,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "block": 18,
+          "chart_data": [
+            [
+              "Zand",
+              77.0
+            ],
+            [
+              "Leem",
+              72.0
+            ],
+            [
+              "Klei",
+              93.0
+            ],
+            [
+              "Veen",
+              58.0
+            ],
+            [
+              "Polder",
+              49.0
+            ]
+          ],
+          "column": 1,
+          "columns_in_section": 2,
+          "kind": "vector",
+          "picture_on_page": true,
+          "type": "figure"
+        },
+        {
+          "block": 19,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "block": 20,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "block": 21,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "block": 22,
+          "column": 2,
+          "columns_in_section": 2,
+          "kind": "raster",
+          "picture_on_page": true,
+          "type": "figure"
+        }
+      ],
+      "has_raster_figure": true,
+      "has_table": false,
+      "has_vector_figure": true,
+      "is_scan": true,
+      "max_columns": 2,
+      "page": 2,
+      "text_not_in_markdown": [
+        "2",
+        "0",
+        "20",
+        "40",
+        "60",
+        "80",
+        "100",
+        "ton/ha",
+        "Zand",
+        "Leem",
+        "Klei",
+        "Veen",
+        "Polder"
+      ]
+    },
+    {
+      "continues_from_previous": [],
+      "continues_on_next": [],
+      "elements": [
+        {
+          "block": 23,
+          "chart_data": [
+            [
+              "Zand",
+              38.0
+            ],
+            [
+              "Leem",
+              48.0
+            ],
+            [
+              "Klei",
+              70.0
+            ],
+            [
+              "Veen",
+              35.0
+            ],
+            [
+              "Polder",
+              27.0
+            ]
+          ],
+          "column": 1,
+          "columns_in_section": 1,
+          "kind": "vector",
+          "picture_on_page": true,
+          "type": "figure"
+        },
+        {
+          "block": 24,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "block": 25,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "block": 26,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "block": 27,
+          "column": 1,
+          "columns_in_section": 2,
+          "type": "list"
+        },
+        {
+          "block": 27,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "list"
+        },
+        {
+          "block": 28,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "heading"
+        },
+        {
+          "block": 29,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        },
+        {
+          "block": 30,
+          "column": 2,
+          "columns_in_section": 2,
+          "type": "paragraph"
+        }
+      ],
+      "has_raster_figure": false,
+      "has_table": false,
+      "has_vector_figure": true,
+      "is_scan": true,
+      "max_columns": 2,
+      "page": 3,
+      "text_not_in_markdown": [
+        "3",
+        "0",
+        "20",
+        "40",
+        "60",
+        "80",
+        "ton/ha",
+        "Zand",
+        "Leem",
+        "Klei",
+        "Veen",
+        "Polder"
+      ]
+    }
+  ]
+}
