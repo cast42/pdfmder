@@ -6,6 +6,7 @@ import typer
 from typer.testing import CliRunner
 
 from pdfmder.cli import cli
+from pdfmder.llm_markdown import PageMetrics
 
 app = typer.Typer(add_completion=False)
 app.command()(cli)
@@ -45,8 +46,10 @@ def test_happy_path_writes_output_file(tmp_path: Path, monkeypatch) -> None:
     We stub the LLM call to avoid network access during tests.
     """
 
-    def fake_convert_to_markdown(**_kwargs) -> str:
-        return "# Page\n\nHello\n"
+    def fake_convert_to_markdown(**_kwargs) -> tuple[str, PageMetrics]:
+        return "# Page\n\nHello\n", PageMetrics(
+            model="test", input_tokens=10, output_tokens=5, total_tokens=15, duration_s=0.1, fallback=False
+        )
 
     monkeypatch.setattr("pdfmder.converter.convert_to_markdown", fake_convert_to_markdown)
 
@@ -57,11 +60,12 @@ def test_happy_path_writes_output_file(tmp_path: Path, monkeypatch) -> None:
     out_path = tmp_path / "out.md"
 
     runner = CliRunner()
-    with runner.isolated_filesystem(temp_dir=tmp_path):
-        result = runner.invoke(app, [str(pdf_path), "--output", str(out_path)])
+    monkeypatch.chdir(tmp_path)
+    result = runner.invoke(app, [str(pdf_path), "--output", str(out_path)])
 
     assert result.exit_code == 0
     assert out_path.exists()
     produced = out_path.read_text(encoding="utf-8").strip()
     assert produced
     assert "# Page" in produced
+    assert "LLM usage per page" in result.stdout
